@@ -1,0 +1,32 @@
+\documentclass[10pt]{report}
+
+\include{Functional/Packages} % Imports all the required packages.
+\include{Functional/Preamble}
+
+\begin{document}
+
+\input{Functional/Title_Page}
+
+\setcounter{page}{2} % Count the title page, even though it's unnumbered
+
+\ChapterTitle{CONTENTS}
+\customtoc
+
+\include{Content/1-Preliminary}
+\include{Content/2-Foundations}
+\include{Content/3-Inflation}
+\include{Content/4-Labor}
+\include{Content/5-Growth}
+\include{Content/6-Financial}
+\include{Content/7-Banking}
+\include{Content/8-Communication}
+\include{Content/9-Forecasting}
+\include{Content/10-Recommendation}
+\include{Content/11-QA}
+
+% Appendices
+\include{Content/Appendix-Glossary}
+\include{Content/Appendix-DrillSheet}
+\include{Content/Appendix-Sources}
+
+\end{document}

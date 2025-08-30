@@ -1,0 +1,9 @@
+\
+% ---------- Functional/New_Page_Numbers.tex ----------
+% Restart numbering and switch to arabic with "Page X of Y" footer
+\clearpairofpagestyles
+\renewcommand{\pagemark}{{\usekomafont{pagenumber}{Page \thepage\ of \pageref{LastPage}}}}
+\ohead*{\vspace{-1cm}College Fed Challenge Macro Handbook \hfill}
+\ofoot*{\pagemark}
+\pagenumbering{arabic}
+\setcounter{page}{1}
